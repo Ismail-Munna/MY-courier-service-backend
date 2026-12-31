@@ -1,0 +1,10 @@
+datasource db {
+  provider = "postgresql"
+  extensions = [vector]
+   
+}
+
+generator client {
+  provider = "prisma-client-js"
+   previewFeatures = ["postgresqlExtensions"]
+}

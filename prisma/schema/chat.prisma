@@ -1,0 +1,18 @@
+
+model CourierKnowledgeEmbedding {
+  id        String            @id @default(dbgenerated("gen_random_uuid()"))
+  
+           
+  content   String?         
+ 
+
+  metadata  Json?             
+
+
+  embedding Unsupported("vector")
+
+  createdAt DateTime          @default(now())
+  updatedAt DateTime          @default(now())@updatedAt
+
+  @@map("courier_knowledge_embeddings")
+}
